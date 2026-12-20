@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenCode Client</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>OpenCode Client</h1>
+      <label>Server URL</label>
+      <input id="url" value="http://192.168.1.10:4096" />
+      <button id="connect">Buat sesi</button>
+      <label>Prompt</label>
+      <textarea id="prompt" rows="4" placeholder="Tulis permintaan..."></textarea>
+      <div class="row">
+        <button id="send">Kirim</button>
+        <button id="read">Baca balasan</button>
+      </div>
+      <label>Status</label>
+      <pre id="status">Belum terhubung.</pre>
+      <label>Balasan</label>
+      <pre id="reply"></pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

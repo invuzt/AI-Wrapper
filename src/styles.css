@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #10131a;
+  color: #e8edf7;
+}
+main {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+h1 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+label {
+  font-size: 12px;
+  color: #9fb0c9;
+}
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #2a3446;
+  border-radius: 8px;
+  padding: 10px;
+  background: #171c27;
+  color: #e8edf7;
+  font: inherit;
+}
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #3d7eff;
+  color: white;
+  font-weight: 600;
+}
+.row {
+  display: flex;
+  gap: 8px;
+}
+.row button {
+  flex: 1;
+}
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #171c27;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 44px;
+  margin: 0;
+}
